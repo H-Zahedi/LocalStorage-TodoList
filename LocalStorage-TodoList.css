@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "IRANSans", sans-serif;
+}
+
+body {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 80%;
+}
+
+h2, h3 {
+    text-align: center;
+    font-size: 27px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #444;
+}
+
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #bdbdbd;
+    outline: none;
+}
+
+button {
+    width: 130px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: #fff;
+}
+
+.btn-primary {
+    background: #4a90e2;
+}
+
+.btn-primary:hover {
+    background: #357ABD;
+}
+
+.btn-danger {
+    background: #e74c3c;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+
+h3 {
+    margin-top: 7px;
+    text-align: left;
+}
+
+/* --- Todo List --- */
+#todoList {
+    list-style: none;
+    margin-top: 10px;
+    padding: 0;
+    display: block; /* ul رو block می‌کنیم تا li کنترل شود */
+}
+
+#todoList li {
+    width: 100%;
+    background: #f1f1f1;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* متن سمت راست، دکمه‌ها سمت چپ */
+    transition: 0.3s;
+}
+
+#todoList li:hover {
+    background: #e6e6e6;
+}
+
+#todoList li label {
+    margin-right: auto;
+}
+
+/* دکمه‌ها کنار هم و فاصله بین آن‌ها */
+#todoList li button {
+    margin-left: 6px;
+}
+
+.btn-success {
+    background-color: green;
+}
+
+.btn-success:hover {
+    background-color: darkgreen;
+}
+
+.delete-btn {
+    background: #ff4d4d;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #d93636;
+}
